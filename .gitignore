@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+*.mp4
+*.csv
